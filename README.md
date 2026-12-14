@@ -1,2 +1,0 @@
-# vishwaok.github.io
-Portfolio
